@@ -1,0 +1,14 @@
+# Secrets & environment
+.env
+.streamlit/secrets.toml
+
+# Virtual environments & caches
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated workflow images & local sqlite state
+*.png
+*.sqlite
+
